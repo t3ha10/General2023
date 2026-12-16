@@ -1,0 +1,7 @@
+.hand_watch {
+    border: 3px black solid;
+    width: 200px;
+    height: 200px;
+    border-radius: 999px;
+    position: relative;
+}

@@ -1,0 +1,78 @@
+.timeline_label {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.label_all {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+}
+.icon_left {
+    color: #7851d8;
+}
+.label_word {
+    color: rgb(50, 39, 90);
+}
+.icon_right {
+    color: #948fa0;
+}
+.hover .icon_right {
+    color: black;
+
+}
+
+
+
+
+.selected_timeline_label {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.line {
+    border-bottom: 2px #322163 solid;
+    width: 100%;
+    position: relative;
+}
+
+.dot {
+    color: rgb(50, 33, 99);
+    border-radius: 999px;
+    padding: 3px;
+    background: white;
+    font-size: 12px;
+    position: absolute;
+    left: 50%;
+    top: -50%;
+    transform: translate(-50%, -50%);
+}
+.selected_timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.line.compare1 {
+    border-bottom-color: #7754d0;
+    border-bottom-style: dashed;
+}
+.compare1 .dot {
+    color: rgb(119, 84, 208);
+}
+.line.compare2 {
+    border-bottom-color: #50897e;
+    border-bottom-style: dashed;
+}
+.compare2 .dot {
+    color: rgb(80, 137, 126);
+}
+.line.compare3 {
+    border-bottom-color: #ce3c75;
+    border-bottom-style: dashed;
+}
+.compare3 .dot {
+    color: rgb(206, 60, 117);
+}

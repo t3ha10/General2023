@@ -1,0 +1,38 @@
+<html>
+    <head>
+    </head>
+    <body>
+      <div>
+        
+      </div>
+    </body>
+    <script>
+      mayCanlendar = {
+        "current": "27 May 2023",
+        "day": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+        "calendar": [
+          [{"date": 30, "month": "previous"}, {"date": 1, "month": "this"}, {"date": 2, "month": "this"}, {"date": 3, "month": "this"}, {"date": 4, "month": "this"}, {"date": 5, "month": "this"}, {"date": 6, "month": "this"}],
+          [{"date": 7, "month": "this"}, {"date": 8, "month": "this"}, {"date": 9, "month": "this"}, {"date": 10, "month": "this"}, {"date": 11, "month": "this"}, {"date": 12, "month": "this"}, {"date": 13, "month": "this"}],
+          [{"date": 14, "month": "this"}, {"date": 15, "month": "this"}, {"date": 16, "month": "this"}, {"date": 17, "month": "this"}, {"date": 18, "month": "this"}, {"date": 19, "month": "this"}, {"date": 20, "month": "this"}],
+          [{"date": 21, "month": "this"}, {"date": 22, "month": "this"}, {"date": 23, "month": "this"}, {"date": 24, "month": "this"}, {"date": 25, "month": "this"}, {"date": 26, "month": "this"}, {"date": 27, "month": "this", "isToday": true} ],
+          [{"date": 28, "month": "this"}, {"date": 29, "month": "this"}, {"date": 30, "month": "this"}, {"date": 31, "month": "this"}, {"date": 1, "month": "next"}, {"date": 2, "month": "next"}, {"date": 3, "month": "next"}]
+        ]
+      }
+      function min2(f) {
+        var n = f.length;
+        var a = f[0];
+        var b = f[0];
+        for (i = 1; i < n - 1; i++) {
+          for (j = 0; j < n - 1; j++) {
+            if (a < f[i]) {
+            a = f[i];
+            b = f[j];
+          } 
+          }
+          
+        }
+        return a ;
+      }
+
+    </script>
+</html>

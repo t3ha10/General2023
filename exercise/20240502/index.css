@@ -1,0 +1,44 @@
+section {
+    margin-bottom: 1rem;
+}
+
+.price_left {
+    padding: 40px;
+    border: 3px green solid;
+    border-radius: 10px;
+    
+}
+.price_right {
+    padding: 40px;
+    border: 3px black solid;
+    border-radius: 10px;
+
+}
+.price {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.min_width_price_box {
+    min-width: 50px;
+}
+
+.font_L {
+    font-size: 25px;
+    font-weight: 700;
+}
+.euro_price {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.flex_col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+ 
+}

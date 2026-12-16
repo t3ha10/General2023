@@ -1,0 +1,26 @@
+
+/*sắp xếp dãy số*/
+function sort(f) {
+  var n = f.length;
+
+  for (j = 0 ; j < n - 1 ; j++) {
+    var isDone = true;
+
+    for (i = 0 ; i < n - 2 ; i++) {
+      if (f[i] > f[i + 1]) {
+        
+        var tam = f[i];
+        f[i] = f[i + 1];
+        f[i + 1] = tam;
+
+        isDone = false;
+      }
+    }
+
+    if (isDone == true) {
+      return f;
+    }
+  }
+
+  return f;
+}

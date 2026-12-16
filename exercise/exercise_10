@@ -1,0 +1,19 @@
+/* Bài tập:
+Cho một bảng số gồm n cột và m dòng, hãy sắp xếp bảng theo thứ tự tăng dần từ trái qua phải và từ trên xuống
+
+Ví dụ:
+n = 3, m = 2
+1  |  6  |  3
+2  |  5  |  4
+
+Kết quả:
+1  |  2  |  3
+4  |  5  |  6 
+
+Bài 3:
+Cho số ngày trong tháng, hỏi ngày đó là thứ mấy trong tuần. Biết rằng ngày đầu tiên của tháng là thứ 3
+Ví dụ:
+1 => “Thứ 3”
+2 => “Thứ 4"
+3 => “Thứ 5”
+*/l

@@ -1,0 +1,71 @@
+.btn {
+    border-radius: 999px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 7px 15px;
+    border: none;
+
+}
+.content {
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 13px;
+    font-weight: 400;
+}
+.icon {
+    font-size: 18px;
+
+}
+.btn_style {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+/* style1 */
+.style1 .icon {
+    color: white;
+}
+.style1 .content {
+    color: white;
+}
+.style1 {
+    background-color: #312066;
+}
+
+/* style2 */
+.style2 .icon {
+    color: white;
+}
+.style2 .content {
+    color: white;
+}
+.style2 {
+    background-color: rgb(106, 164, 153);
+}
+
+/* style3 */
+.style3 {
+    border: 1px #312066 solid;
+}
+.style3 .icon {
+    color: #312066;
+}
+.style3 .content {
+    color: #312066;
+}
+.style3 {
+    background-color: white;
+}
+
+/* style4 */
+.style4 .icon {
+    color: #312066;
+}
+.style4 .content {
+    color: #312066;
+}
+.style4 {
+    background-color: white;
+}

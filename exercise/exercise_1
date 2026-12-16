@@ -1,0 +1,53 @@
+/* Cho tổng số giây của đồng hồ, hãy tính các đơn vị ngày, giờ, phút, giây từ tổng số giây đó.
+Ví dụ: 3600
+Kết quả:
+ngày = 0, giờ = 1, phút = 0, giây = 0 
+Ví dụ 9 / 2 = 4.5
+var số_dư = 9 % 2 => 1
+và số_nguyên = (9 - số_dư) / 2 => 4
+*/
+
+// Purpose: Divide n and get quotient
+function quotient(a, b) {
+    return (a - (a % b)) / b;
+}
+
+function getDayTime(n) {
+    var remain = n;
+
+    var day = quotient(remain, 86400);
+    remain = remain % 86400;
+    var hour = quotient(remain, 3600);
+    remain = remain % 60;
+    var minute = quotient(remain, 60);
+    second = remain;
+
+    return day + " ngày " + hour + " giờ " + minute + " phút " + second + " giây";
+}
+
+1 ngay
+2 gio
+30 phut
+50 giay
+
+50 + (30 * 60) + (2 * 60 * 60) + (ngay * 24 * 60 * 60) = 95450
+remain + (ngay * 24 * 60 * 60) = 95450
+
+hour = (95450 - (50 + (30 * 60)) - (ngay * 24 * 60 * 60)) / 3600
+     = (n - x - ngay * 86400) / 3600
+     = (95450 - x - 1 * 86400) / 3600
+
+remain = 95450
+day = 1
+remain = 9050
+hour 2
+remain = 1850
+minute = 30
+second = 50
+
+
+
+
+
+
+
