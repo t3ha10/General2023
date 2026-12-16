@@ -1,0 +1,42 @@
+.full_screen {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: black;
+}
+
+.scan_qr {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.camera_real {
+    background-color: rgb(173, 166, 166);
+    width: calc(100%-20px);
+    height: 100%;
+    border-radius: 16px;
+    flex: 1;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+.title_scan {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.page4_main {
+    display: flex;
+    flex-direction: column;
+    padding-left: 24px;
+    padding-bottom: 24px;
+    padding-right: 24px;
+}
+.height_fixed {
+    height: 97px;
+}

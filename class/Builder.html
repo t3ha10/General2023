@@ -1,0 +1,47 @@
+<html>
+  <head>
+    
+  </head>
+  <body>
+    <div>
+      Builder
+    </div>
+    <div id="UI">
+      
+    </div>
+
+
+
+    
+    <script>
+      class Builder {
+        constructor() {
+          this.root = document.getElementById("UI");
+        }
+        
+        createText(text) {
+          // this.root.textContent = this.root.textContent + "\n" + text;
+          var div = document.createElement("div");
+          this.root.appendChild(div);
+          div.textContent = text;
+        }
+        createButton(text) {
+          var button = document.createElement("button");
+          this.root.appendChild(button);
+          button.textContent = text;
+        }
+      }
+
+      class UI extends Builder {
+
+      }
+
+      
+      // Begin
+      var person = new Builder();
+      person.createText("Hello World");
+      person.createText("Good Morning");
+      person.createButton("Login");
+    </script>
+  </body>
+</html>

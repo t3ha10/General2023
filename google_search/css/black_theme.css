@@ -1,0 +1,46 @@
+body.black_theme {
+  background-color: #202124;
+}
+.black_theme .app_color {
+  color: #e2e2e3;
+}
+
+.black_theme .login {
+  color: black;
+  background-color: #8ab4f8;
+}
+.black_theme .logo_img {
+  background-image: url("https://www.google.com/images/branding/googlelogo/1x/googlelogo_light_color_272x92dp.png");
+}
+.black_theme .txt_black {
+  color: #bdc1c6;
+}
+.black_theme .txt_blue {
+  color: #8ab4f8;
+}
+.black_theme .txt_lightgrey {
+  color: #bdc1c6;
+}
+.black_theme .input_search {
+  background-color: transparent;
+  caret-color: white;
+}
+
+.black_theme .extra_functions button {
+  background-color: #303134;
+}
+.black_theme .tabbar {
+  background-color: #171717;
+  color: #7f8487;
+}
+.black_theme .country {
+  border-bottom: 1px solid #3c4043;
+
+}
+
+
+.black_theme .link_tab a {
+  color: #7f8487;
+
+}
+

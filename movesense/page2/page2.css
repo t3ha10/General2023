@@ -1,0 +1,92 @@
+.card {
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+
+}
+.inf_card {
+    border: 1px solid #D4D4D8;
+    padding: 10px;
+    border-radius: 12px;
+}
+.inf_detail {
+    display: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.inf_detail.active {
+    display: block;
+}
+.inf_email {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+
+}
+.input_email {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: none;
+    border-bottom: 1px solid black;
+
+}
+.inf_birthyear {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+
+
+}
+.input_birthyear {
+    border: none;
+    border-bottom: 1px solid black;
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+
+}
+
+.input_birthyear:required:invalid {
+    color: #666;
+}
+.gender_box {
+    padding: 24px 0;
+}
+.gender_options {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 12px;
+    gap: 10px;
+}
+.gender_option {
+    flex: 1;
+    cursor: pointer;
+
+}
+.icon_in_btn {
+    padding-right: 8px;
+    display: none;
+}
+.inf_extra {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 16px;
+}
+.inf_extra.display_none {
+    display: none;
+}
+
+.btn_extra {
+    width: 100%;
+    cursor: pointer;
+
+}
+
+.btn_gender_active > .icon_in_btn {
+    display: inline;
+}

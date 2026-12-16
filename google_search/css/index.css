@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-color: white;
+  /* background-color: rgba(32,33,36,1); */
+  font-family: arial,sans-serif;
+
+}
+a,
+button {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+}
+button {
+  background-color: transparent;
+  border: none;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: end;
+  padding: 15px;
+  align-items: center;
+  font-size: 13px;
+}
+.btn_menu {
+}
+.app_color {
+  color: #5f6368;
+}
+.login {
+  color: white;
+  background-color: #1a73e8;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+.logo {
+  margin: auto auto 25px auto;
+}
+.logo_img {
+  background-image: url("https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png");
+  height: 92px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.fake_height {
+  height: 20%;
+}
+.main {
+  text-align: center;
+}
+
+.txt_black {
+  color: #4d5156;
+}
+.txt_blue {
+  color: #1a0dab;
+}
+.txt_lightgrey {
+  color: #bdc1c6;
+}
+.search_box {
+  padding: 10px 15px;
+  max-width: 560px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.input_search {
+  background-color: transparent;
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  /* caret-color: white; */
+}
+
+.search_box .icon_search {
+  font-size: 20px;
+  padding-right: 10px;
+}
+.extra_functions {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  justify-content: center;  
+}
+.extra_functions button {
+  background-color: #f2f2f2;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+
+}
+.gg_languages {
+  font-size: 13px;
+}
+.languages a {
+  padding-left: 5px;
+}
+.tabbar {
+  position: fixed;
+  bottom: 0;
+  background-color: #f2f2f2;
+  width: 100%;
+  color: #7f8487;
+  font-size: 14px;
+}
+.country {
+  border-bottom: 1px solid #dadce0;
+  padding: 15px 25px;
+
+}
+
+.link_tab {
+  display: flex;
+  flex-direction: row;
+  /* flex-wrap: wrap; */
+  justify-content: space-between;
+  padding: 0 15px;
+
+}
+.link_tab a {
+  color: #7f8487;
+  padding: 15px 15px;
+  display: inline-block;
+
+
+}
+.margin_r30 {
+  margin-right: 30px;
+}
+.font_sz14 {
+  font-size: 14px;
+}
+
+@media (min-width: 800px) and (max-width: 1366px ) {
+  .fake_height {
+    height: 0%;
+  }
+}
+@media (max-width: 1200px) {
+  .link_tab {
+    justify-content: space-evenly;
+  
+  }
+}

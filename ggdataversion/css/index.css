@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+a {
+  text-decoration: none;
+}
+a, button {
+  cursor: pointer;
+}
+button {
+  background-color: transparent;
+  border: none;
+}
+#google {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: center;  
+  gap: 15px;
+  margin: 10px 15px;
+}
+.navbar a:nth-child(1),
+.navbar a:nth-child(2) {
+  color: black;
+  font-size: 14px;
+}
+.navbar a:nth-child(3) {
+  color:#5f6367;
+  padding-left: 10px;
+  padding-right: 5px;
+}
+.navbar a:nth-child(4)  {
+  padding: 10px 25px;
+  background-color: #1c73e8;
+  border-radius: 5px;
+  color: white;
+}
+.fake_height {
+  height: 20%;
+}
+.main {
+  max-width: 560px;
+  width: 100%;
+  margin: 25px auto;
+  text-align: center;
+  flex: 1;
+}
+#logo {
+  background-image: url(https://www.google.com.vn/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png);
+  height: 92px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  width: 100%;
+  margin-bottom: 30px;
+}
+.search_box {
+  display: flex;
+  flex-direction: row;
+  padding: 10px;
+  color: #9aa0a6;
+}
+.search_box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  width: 100%;
+}
+.search_box span {
+  padding: 2px 8px;
+  font-size: 22px;
+}
+.search_box span:nth-child(1)  {
+  color: #9aa0a6;
+}
+.search_box span:nth-child(3)  {
+  color: #7b7b7b;
+}
+#tabbar {
+  background-color: #f2f2f2;
+  width: 100%;
+}
+.country {
+  color: #707579;
+  padding: 15px 30px;
+  border-bottom: 1px solid #d9dce0;
+}
+.link_tab {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 15px 25px;
+}
+.link_tab a,
+.link_tab button {
+  color: #707579;
+  margin: 0 15px;
+}
+.link_tab button {
+  font-size: 16px;
+  font-family: Times;
+
+}
+.extra_functions button {
+  font-size: 14px;
+  padding: 10px 15px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+.extra_functions {
+  margin: 25px 0;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  justify-content: center;
+}
+.gg_languages {
+  font-size: 14px;
+
+}
+.gg_languages a {
+  padding: 5px;
+  color: #1a0dab;
+}
+.hide {
+  display: none;
+}

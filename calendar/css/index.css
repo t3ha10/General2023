@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+}
+.calendar {
+  width: 280px;
+  margin: 10px;
+}
+#title {
+  font-size: 30px;
+}
+#month {
+  font-size: 25px;
+  color: rgb(255, 43, 52);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 5px;
+}
+#days {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  height: 40px;
+  padding: 5px 0; 
+}
+#dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  height: 240px;
+}
+
+.date {
+  padding: 5px;
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(127, 127, 126);
+  cursor: pointer;
+}
+.day {
+  padding: 5px;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(121, 125, 87);
+}
+.current {
+  color: #000;
+}
+.today {
+  background-color: rgb(193, 88, 88);
+  color: #fff;
+}

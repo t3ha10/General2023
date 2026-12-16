@@ -1,0 +1,45 @@
+#btn_setting {
+
+}
+.setting_popup {
+  position: relative;
+  display: inline-block;
+}
+.st_popup {
+  position: absolute;
+  bottom: 100%;
+  right: 0 ;
+  background-color: white;
+  box-shadow: 0 2px 10px 0 rgba(0,0,0,0.2);
+  border-radius: 5px;
+  padding: 5px 0;
+
+}
+.hide {
+  display: none;
+}
+.st_popup a {
+  display: inline-block;
+  padding: 4px 16px;
+  white-space: nowrap;
+  line-height: 23px;
+  color: black;
+}
+
+.styleHr {
+  border: none;
+  border-top: 1px solid #bdc1c6 ;
+}
+
+
+.black_theme .st_popup {
+  
+  background-color: #202124;
+  box-shadow: 1px 1px 15px 0px #171717;
+}
+.black_theme .st_popup a {
+  color: #bdc1c6;
+}
+.black_theme .styleHr {
+  border-top: 1px solid #3c4043 ;
+}

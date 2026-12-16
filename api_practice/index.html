@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #screen {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+      gap: 5px;
+      max-width: 1024px;
+      margin: auto;
+    }
+    .pic {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+    }
+
+  </style>
+</head>
+<body>
+  <div id="screen">
+
+  </div>
+
+  <script>
+    function displayList(list) {
+      let screen = document.getElementById("screen");
+
+      for (let i = 0; i < list.length; i++) {
+        createProduct(list[i], screen);
+      }
+    }
+    function createProduct (item, screen) {
+      let div = document.createElement("div");
+      let img = document.createElement("img");
+      let span = document.createElement("span");
+      screen.appendChild(div);
+      div.setAttribute("class", "pic")
+      div.appendChild(img);
+      img.setAttribute("src", item.url);
+      img.setAttribute("style", "width: 100%");
+      div.appendChild(span);
+      span.textContent = item.id;
+
+
+
+    }
+    async function getList() {
+      let response = await fetch("https://api.thecatapi.com/v1/images/search?limit=10");
+      
+      let list = await response.json()
+      
+      return list;
+    }
+
+    async function main() {
+      let list = await getList();
+
+      console.log(list)
+
+      displayList(list);
+
+    }
+
+    main()
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+}
+* {
+    box-sizing: border-box;
+}
+button {
+    font-family: 'Times New Roman', Times, serif;
+}
+.screen {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.position_status_bar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.status_bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+}
+
+.clock {
+    font-weight: 600;
+}
+.fake_height_top {
+    height: 58px;
+}
+.main {
+    flex: 1;
+    padding-left: 24px;
+    padding-bottom: 24px;
+    padding-right: 24px;
+
+}
+.text_center {
+    text-align: center;
+    
+}
+.img_center {
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title {
+    font-size: 30px;
+    font-weight: 500;
+}
+.description {
+    line-height: 1.75;
+    font-size: 19px;
+}
+.term {
+    padding-left: 2px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    font-size: 19px;
+    color: rgb(121, 121, 121);
+    text-align: center;
+}
+.note_term {
+    color: rgb(11, 7, 7);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.btn_bottom {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    background-color: white;
+    padding: 0 25px 32px 25px;
+}
+.btn_bottom > * {
+    flex: 1;
+}
+
+.fake_height {
+    height: 100px
+}
+
+.header_logo {
+    padding-bottom: 15px;
+}
+.header_term {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.padding25 {
+    padding: 25px;
+}
+.contents {
+    color: rgb(121, 121, 121);
+    font-weight: 200;
+
+}
+
+

@@ -1,0 +1,155 @@
+<html>
+    <head></head>
+    <body>
+        <div>
+            <div></div>
+            <div id="UI">
+    
+            </div>
+
+        </div>
+        
+        <script>
+            class Builder {
+                constructor () {
+                    this.root = document.getElementById("UI");
+                }
+                createHead(text) {
+                // this.root.textContent = this.root.textContent + "\n" + text;
+                    var div = document.createElement("div");
+                    this.root.appendChild(div);
+                    div.textContent = text;
+                }
+
+                createInput(text) {
+                    var div = document.createElement("div");
+                    var span = document.createElement("span")
+                    var input = document.createElement("input")
+                    this.root.appendChild(div);
+                    div.appendChild(span);
+                    span.textContent = text;
+                    div.appendChild(input);
+                }
+                createButton(text) {
+                    var div = document.createElement("div");
+                    var button = document.createElement("button");
+                    this.root.appendChild(div);
+                    div.appendChild(button);
+                    button.textContent = text;
+                }
+            }
+
+            // class LoginPage {
+            //     createForm
+            //     display()
+            //     clear
+            //     destroy()
+            // }
+            // class RegisterPage {
+            // }
+            // // Begin / start
+            // login = new LoginPage()
+            // register = bew RegisrepG
+            // login.display()
+            // login.destroy()
+            // b.display()
+            class FormBuilder extends Builder {
+                constructor() {
+                    super()
+                    this.form = []
+                }
+                displayForm() {
+                    for (var i = 0; i < this.form.length; i++) {
+                        if (this.form[i].kind == "head") {
+                            this.createHead(this.form[i].content);
+                        } else if (this.form[i].kind == "input") {
+                            this.createInput(this.form[i].content);
+                        } else {
+                            this.createButton(this.form[i].content);
+                        }
+                    }
+                }
+            }
+
+            class UILogin extends FormBuilder {
+                    constructor() {
+                        super()
+
+                        this.form = [
+                            {
+                                "kind": "head",
+                                "content": "Login Form",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "username: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "password: ",
+                            },
+                            {
+                                "kind": "button",
+                                "content": "Login",
+                            }
+                            
+                        ]
+                    }
+                    
+                }
+
+                class UIRegister extends FormBuilder {
+                    constructor() {
+                        super()
+
+                        this.form = [
+                            {
+                                "kind": "head",
+                                "content": "Register Form",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "Full name: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "Age: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "first name: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "last name: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "Password: ",
+                            },
+                            {
+                                "kind": "input",
+                                "content": "Confirm Password: ",
+                            },
+                            {
+                                "kind": "button",
+                                "content": "Register",
+                            }
+                            
+                        ]
+                    }
+                }
+
+
+                var uilogin = new UILogin();
+                uilogin.displayForm();
+
+                
+                var uiregister = new UIRegister();
+                uiregister.displayForm();
+
+
+            
+        </script>
+    </body>
+</html>

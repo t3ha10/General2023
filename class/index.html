@@ -1,0 +1,40 @@
+<html>
+  <head>
+    <script>
+      class Animal {
+        constructor(name, arm, leg) {
+          this.name = name;
+          this.arm = arm;
+          this.leg = leg;
+        }
+        walk(){
+          console.log(this.name + " is walking");
+        }
+      }
+      class Human extends Animal {
+        constructor() {
+          super("My",2,2);
+        }
+      }
+      class Dog extends Animal {
+        constructor() {
+          super("Mun",0,4)
+        }
+      }
+      var ani = new Animal("Bird",3,8);
+      var someone = new Human();
+      var puppy = new Dog();
+      console.log(ani)
+      console.log(someone)
+      console.log(puppy)
+
+      ani.walk();
+      someone.walk();
+      puppy.walk();
+
+    </script>
+  </head>
+  <body>
+    <div>WEB</div>
+  </body>
+</html>

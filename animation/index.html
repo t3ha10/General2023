@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .main {
+      position: relative;
+      width: 8rem;
+      height: 13.1rem;
+    }
+    .card {
+      display: flex;
+      padding: 10px;
+      font-size: 32px;
+      font-weight: 700;
+      border: none;
+      border-radius: 18px;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      transition: all 0.5s ease;
+      transform-origin: 30% 100%;
+    }
+
+    .one {
+      background: #9c5050;
+    }
+    .two {
+      background: rgb(192, 122, 18);
+    }
+    .three {
+      background: rgb(223, 217, 43);
+    }
+    .four {
+      background: rgb(26, 118, 21);
+    }
+    .five {
+      background: rgb(14, 85, 143);
+    }
+    
+
+    .main:hover > .card {
+      box-shadow: 1px 1px 15px 0px #171717;
+
+    }
+    .main:hover > .one {
+      transform: rotate(-37deg); 
+    }
+    .main:hover > .two {
+      transform: rotate(-21deg); 
+    }
+    .main:hover > .three {
+      transform: rotate(-5deg); 
+    }
+    .main:hover > .four {
+      transform: rotate(11deg); 
+    }
+    .main:hover > .five {
+      transform: rotate(32deg); 
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="main">
+    <button class="card one">1</button>
+    <button class="card two">2</button>
+    <button class="card three">3</button>
+    <button class="card four">4</button>
+    <button class="card five">5</button>
+  </div>
+
+</body>
+</html>

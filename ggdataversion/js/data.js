@@ -1,0 +1,33 @@
+const searchObject = {
+  "inits": [
+    "Trending searches",
+    "man utd transfer news",
+    "jenni hermoso luis rubiales",
+    "warframe 1999",
+    "valorant champions",
+    "india moon landing",
+    "Bob Barker American television presenter",
+    "newcastle united vs liverpool",
+    "world athletics championships 2023",
+  ],
+  
+  "contents": [
+    "This plugin allows you to display random content anywhere on your site using a shortcode or widget.",
+    "The content is added via a custom post type, so you have full access to the tinyMCE editor.",
+    "To choose entries from a specific group, add the group_id parameter.",
+    "Random content is a great way to simulate activity on your site.",
+    "Set the number of variables, number of objects, positives and trials.",
+    "A negative binomial discrete random variable.",
+    "we use the default settings, which generate 10 normally distributed variables and a single binomial variable.",
+    "pfsgskdeoh",
+    "trnapirzma",
+    "dusnbxrfeo",
+    "eaelvpatmq",
+    "rlqwrpubxr",
+    "tsifwcyxbq",
+    "rbchzepnqz",
+    "jndbssxpem",
+    "cwqwxzfwkh",
+    "teacaulawi",
+  ],
+}

@@ -1,0 +1,43 @@
+#screen {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+
+}
+.number {
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    padding: 5px;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 28px;
+}
+#btn_result,
+#btn_reset {
+    text-align: center;
+    padding: 5px 25px;
+    margin: 10px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.game {
+    width: 520px;
+
+}
+.selected {
+    background-color: red;
+    color: white;
+}
+.selectedResult {
+    background-color: darkblue;
+    color: white;
+}
+.selected.selectedResult {
+    background-color: yellow;
+    color: black;
+}

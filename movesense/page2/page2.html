@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="../general/common.css">
+        <link rel="stylesheet" href="../general/general.css">
+        <link rel="stylesheet" href="./page2.css">
+    </head>
+    <body>
+        <div class="screen">
+            <div class="position_status_bar">
+                <div class="status_bar">
+                    <span class="clock">9:41</span>
+                    <div>
+                        <img src="../images/CellularConnection.png" alt="">
+                        <img src="../images/Wifi.png" alt="">
+                        <img src="../images/Battery.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="fake_height_top"></div>
+            <div class="main">
+                <div class="header_logo">
+                    <img src="../images/logo_img.png" alt="">
+                </div>
+                <div class="title_start">
+                    <h3 class="txt_h1">Let's get started!</h3>
+                    <p class="txt_subtitle1">We need a few details of you to optimize your experience with Movesense ECG app.</p>
+                </div>
+                <div>
+                    <div class="inf_card">
+                        <div class="card">
+                            <img src="../images/i28x28.png" alt="">
+                            <span class="txt_body2">Why are we asking this?</span>
+                        </div>
+                        <div class="inf_detail txt_body1">Age and gender are used for estimating the maximum heart rate. Email address, if provided, is used as the default recipient address for sharing recordings.</div>
+                    </div>
+
+
+                    <div class="inf_email">
+                        <label for="email" class="txt_body2">Email</label>
+                        <input id="email" class="input_email" type="text" placeholder="Email">
+                    </div>
+
+
+                    <div class="inf_birthyear">
+                        <label for="birthyear" class="txt_body2">Birth year</label for="birthyear">
+                        <select class="input_birthyear" id="birthyear" required>
+                            <option class="txt_subtitle1" value="" hidden>Select birth year</option>
+                        </select>
+                    </div>
+
+                    
+                    <div>
+                        <div class="txt_body2">What is your gender?</div>
+                        <div class="inf_gender">
+                            <div class="gender_box">
+                                <div class="gender_options">
+                                    <button class="btn_gender gender_option btn btn_subtle txt_subtitle2 btn_lg"><img class="icon_in_btn" src="../images/tick.png"></img>Male</button>
+                                    <button class="btn_gender gender_option btn btn_subtle txt_subtitle2 btn_lg"><img class="icon_in_btn" src="../images/tick.png"></img>Female</button>
+                                </div>
+                                <div>
+                                    <button class="btn_gender btn_extra btn btn_subtle txt_subtitle2 btn_lg"><img class="icon_in_btn" src="../images/tick.png"></img>I don't want to say</button>
+                                </div>
+                            </div>
+                            <div class="inf_extra display_none">
+                                <img class="i_icon" src="../images/i28x28.png" alt="">
+                                <p class="txt_body1">If you choose not to tell your gender we are not able to count your maximum heart rate.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="fake_height"></div>
+            <div class="btn_bottom">
+                <button id="btn_continue" class="btn txt_subtitle2 btn_primary_disabled btn_lg">Continue</button>
+            </div>
+        </div>
+        <script src="./page2.js"></script>
+    </body>
+</html>
